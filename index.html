@@ -1,82 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>What should an architect do?</title>
+<title>BRAVURA — Research Windows</title>
 
 <style>
+* {
+    box-sizing: border-box;
+}
 
 html,
-body{
-    margin:0;
-    width:100%;
-    height:100%;
+body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
 }
 
-body{
-    background:#000;
-    color:#fff;
-    font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;
-
-    display:flex;
-    justify-content:center;
-    align-items:center;
-
-    overflow:hidden;
+body {
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
 }
 
-main{
-    text-align:center;
+/* BRAVURA GRID */
+
+.grid {
+    width: min(94vw, 165vh);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 14px;
 }
 
-h1{
-    font-weight:300;
-    font-size:clamp(2rem,4vw,4rem);
-    line-height:1.25;
-    margin:0;
-    letter-spacing:-0.02em;
+/* WINDOWS */
+
+.window {
+    aspect-ratio: 4 / 3;
+    background: #000;
+    border: 1px solid rgba(255,255,255,0.9);
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    transition: all 0.25s ease;
 }
 
-a.arrow{
-    display:inline-block;
-    margin-top:4rem;
+/* FIRST WINDOW — PTb / DTb */
 
-    color:#8a8a8a;
-    text-decoration:none;
-
-    font-size:5rem;
-    font-weight:300;
-
-    transition:all .25s ease;
+.window:first-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    text-decoration: none;
 }
 
-a.arrow:hover{
-
-    color:white;
-    transform:scale(1.08);
-
+.window:first-child:hover {
+    border-color: white;
 }
 
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .grid {
+        width: 94vw;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(6, auto);
+    }
+}
+
+@media (max-width: 500px) {
+    .grid {
+        width: 92vw;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(12, auto);
+    }
+}
 </style>
-
 </head>
 
 <body>
 
-<main>
+<div class="grid">
 
-<h1>
-What should an architect do?
-</h1>
+    <!-- WINDOW 01 -->
+    <a class="window" href="ptb-dtb.html">
+    </a>
 
-<a class="arrow" href="propositions.html">
-&#8250;
-</a>
+    <!-- WINDOW 02 -->
+    <div class="window"></div>
 
-</main>
+    <!-- WINDOW 03 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 04 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 05 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 06 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 07 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 08 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 09 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 10 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 11 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 12 -->
+    <div class="window"></div>
+
+</div>
 
 </body>
 </html>
