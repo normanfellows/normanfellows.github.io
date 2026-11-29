@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BRAVURA — Research Windows</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* BRAVURA GRID */
+
+.grid {
+    width: min(94vw, 165vh);
+    height: min(94vh, 62vw);
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    gap: 14px;
+}
+
+/* WINDOWS */
+
+.window {
+    position: relative;
+    overflow: hidden;
+    background: #111;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* EMPTY WINDOWS */
+
+.window.empty {
+    background: #080808;
+}
+
+/* IMAGES */
+
+.window img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* CLICKABLE WINDOWS */
+
+.window a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+/* SUBTLE HOVER EFFECT */
+
+.window a img {
+    transition: opacity 0.25s ease;
+}
+
+.window a:hover img {
+    opacity: 0.85;
+}
+
+/* WINDOW 01 */
+
+.window-01 {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+/* WINDOW 12 */
+
+.window-12 {
+    grid-column: 4;
+    grid-row: 3;
+}
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 700px) {
+
+    .grid {
+        width: 94vw;
+        height: 94vh;
+        gap: 8px;
+    }
+
+    .window {
+        border-radius: 6px;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="grid">
+
+    <!-- WINDOW 01: POTTERIES THINKBELT MASTER DIAGRAM -->
+
+    <div class="window window-01">
+        <a href="viewer-01.html">
+            <img
+                src="window-01/item_17790.jpg"
+                alt="Potteries Thinkbelt — Master Diagram, Drawing 064/054"
+            >
+        </a>
+    </div>
+
+
+    <!-- WINDOWS 02–11: FUTURE WINDOWS -->
+
+    <div class="window empty"></div>
+    <div class="window empty"></div>
+    <div class="window empty"></div>
+
+    <div class="window empty"></div>
+    <div class="window empty"></div>
+    <div class="window empty"></div>
+    <div class="window empty"></div>
+
+    <div class="window empty"></div>
+    <div class="window empty"></div>
+    <div class="window empty"></div>
+
+
+    <!-- WINDOW 12: RETURN TO PROFILE -->
+
+    <div class="window window-12">
+        <a href="../../profile.html">
+            <img
+                src="window-12/item_27309.jpg"
+                alt="Return to Profile"
+            >
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
