@@ -48,18 +48,18 @@ body {
     transition: all 0.25s ease;
 }
 
-/* FIRST WINDOW — PTb / DTb */
-
-.window:first-child {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: white;
-    text-decoration: none;
+.window img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
 }
 
-.window:first-child:hover {
+/* LINKED WINDOWS */
+
+.window:first-child:hover,
+.window:last-child:hover {
     border-color: white;
 }
 
@@ -87,8 +87,9 @@ body {
 
 <div class="grid">
 
-    <!-- WINDOW 01 -->
-    <a class="window" href="ptb-dtb.html">
+    <!-- WINDOW 01 — POTTERIES THINKBELT: MASTER DIAGRAM -->
+    <a class="window" href="viewer-01.html" aria-label="Open Bravura Viewer 01">
+        <img src="images/bravura/window-01/item_17790.jpg" alt="Potteries Thinkbelt, drawing 064/054: Master diagram — all areas">
     </a>
 
     <!-- WINDOW 02 -->
@@ -121,8 +122,10 @@ body {
     <!-- WINDOW 11 -->
     <div class="window"></div>
 
-    <!-- WINDOW 12 -->
-    <div class="window"></div>
+    <!-- WINDOW 12 — RETURN TO PROFILE -->
+    <a class="window" href="profile.html" aria-label="Return to Profile">
+        <img src="images/bravura/window-12/item_27309.jpg" alt="Return to Profile">
+    </a>
 
 </div>
 
