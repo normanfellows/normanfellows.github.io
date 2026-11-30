@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="refresh" content="0; url=images/bravura/">
 
 <title>BRAVURA — Research Windows</title>
 
@@ -16,10 +17,10 @@ body {
     margin: 0;
     width: 100%;
     height: 100%;
-    background: #000;
 }
 
 body {
+    background: #000;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -30,89 +31,55 @@ body {
 
 .grid {
     width: min(94vw, 165vh);
-    height: min(94vh, 62vw);
-
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: repeat(3, 1fr);
-
     gap: 14px;
 }
 
 /* WINDOWS */
 
 .window {
-    position: relative;
+    aspect-ratio: 4 / 3;
+    background: #000;
+    border: 1px solid rgba(255,255,255,0.9);
+    border-radius: 16px;
     overflow: hidden;
-    background: #111;
-    border-radius: 12px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    position: relative;
+    transition: all 0.25s ease;
 }
-
-/* EMPTY WINDOWS */
-
-.window.empty {
-    background: #080808;
-}
-
-/* IMAGES */
 
 .window img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: contain;
-    display: block;
+    background: #000;
 }
 
-/* CLICKABLE WINDOWS */
+/* LINKED WINDOWS */
 
-.window a {
-    display: block;
-    width: 100%;
-    height: 100%;
-    cursor: pointer;
+.window:first-child:hover,
+.window:last-child:hover {
+    border-color: white;
 }
 
-/* SUBTLE HOVER EFFECT */
+/* RESPONSIVE */
 
-.window a img {
-    transition: opacity 0.25s ease;
-}
-
-.window a:hover img {
-    opacity: 0.85;
-}
-
-/* WINDOW 01 */
-
-.window-01 {
-    grid-column: 1;
-    grid-row: 1;
-}
-
-/* WINDOW 12 */
-
-.window-12 {
-    grid-column: 4;
-    grid-row: 3;
-}
-
-/* RESPONSIVE LAYOUT */
-
-@media (max-width: 700px) {
-
+@media (max-width: 900px) {
     .grid {
         width: 94vw;
-        height: 94vh;
-        gap: 8px;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(6, auto);
     }
+}
 
-    .window {
-        border-radius: 6px;
+@media (max-width: 500px) {
+    .grid {
+        width: 92vw;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(12, auto);
     }
-
 }
 </style>
 </head>
@@ -121,43 +88,45 @@ body {
 
 <div class="grid">
 
-    <!-- WINDOW 01: POTTERIES THINKBELT MASTER DIAGRAM -->
+    <!-- WINDOW 01 — POTTERIES THINKBELT: MASTER DIAGRAM -->
+    <a class="window" href="viewer-01.html" aria-label="Open Bravura Viewer 01">
+        <img src="window-01/item_27485.jpg"alt="Potteries Thinkbelt, drawing 064/054: Master diagram — all areas">
+    </a>
 
-    <div class="window window-01">
-        <a href="viewer-01.html">
-            <img
-                src="window-01/item_27485.jpg"
-                alt="Potteries Thinkbelt — Master Diagram, Drawing 064/054"
-            >
-        </a>
-    </div>
+    <!-- WINDOW 02 -->
+    <div class="window"></div>
 
-    <!-- WINDOWS 02–11: FUTURE WINDOWS -->
+    <!-- WINDOW 03 -->
+    <div class="window"></div>
 
-    <div class="window empty"></div>
-    <div class="window empty"></div>
-    <div class="window empty"></div>
+    <!-- WINDOW 04 -->
+    <div class="window"></div>
 
-    <div class="window empty"></div>
-    <div class="window empty"></div>
-    <div class="window empty"></div>
-    <div class="window empty"></div>
+    <!-- WINDOW 05 -->
+    <div class="window"></div>
 
-    <div class="window empty"></div>
-    <div class="window empty"></div>
-    <div class="window empty"></div>
+    <!-- WINDOW 06 -->
+    <div class="window"></div>
 
+    <!-- WINDOW 07 -->
+    <div class="window"></div>
 
-    <!-- WINDOW 12: RETURN TO PROFILE -->
+    <!-- WINDOW 08 -->
+    <div class="window"></div>
 
-    <div class="window window-12">
-        <a href="../../profile.html">
-            <img
-                src="window-12/item_27309.jpg"
-                alt="Return to Profile"
-            >
-        </a>
-    </div>
+    <!-- WINDOW 09 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 10 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 11 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 12 — RETURN TO PROFILE -->
+    <a class="window" href="../../profile.html" aria-label="Return to Profile">
+        <img src="images/bravura/window-12/item_27309.jpg" alt="Return to Profile">
+    </a>
 
 </div>
 
