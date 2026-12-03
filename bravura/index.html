@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>BRAVURA — Research Windows</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* BRAVURA GRID */
+
+.grid {
+    width: min(94vw, 165vh);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 14px;
+}
+
+/* WINDOWS */
+
+.window {
+    aspect-ratio: 4 / 3;
+    background: #000;
+    border: 1px solid rgba(255,255,255,0.9);
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    transition: all 0.25s ease;
+}
+
+.window img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
+}
+
+/* LINKED WINDOWS */
+
+.window:first-child:hover,
+.window:last-child:hover {
+    border-color: white;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .grid {
+        width: 94vw;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(6, auto);
+    }
+}
+
+@media (max-width: 500px) {
+    .grid {
+        width: 92vw;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(12, auto);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="grid">
+
+    <!-- WINDOW 01 — POTTERIES THINKBELT: MASTER DIAGRAM -->
+    <a class="window" href="viewer-01.html" aria-label="Open Bravura Viewer 01">
+        <img src="window-01/item_27485.jpg" alt="Potteries Thinkbelt, drawing 064/054: Master diagram — all areas">
+    </a>
+
+    <!-- WINDOW 02 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 03 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 04 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 05 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 06 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 07 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 08 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 09 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 10 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 11 -->
+    <div class="window"></div>
+
+    <!-- WINDOW 12 — RETURN TO GITHUB PROFILE -->
+<a class="window" href="https://github.com/normanfellows" aria-label="Return to GitHub Profile">
+    <img src="window-12/item_27309.jpg" alt="Return to GitHub Profile">
+</a>
+
+</div>
+
+</body>
+</html>
